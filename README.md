@@ -1,2 +1,2 @@
 # ScriptChat
-Script simples para conseguir automatizar conversas copiando para a área de transferência. O intuito é conseguir copiar textos pré escritos para a area de tranferencia afim de ganhar tempo conversando em Chats
+ScriptChat é uma ferramenta open source focada em interação programável com modelos de linguagem, combinando uma interface de terminal moderna com recursos de automação e gerenciamento de contexto.
